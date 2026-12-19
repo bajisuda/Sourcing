@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # India Sourcing Skill
 
 A Claude Code skill for India tech hiring sourcing — build candidate pipelines, map Indian tech talent, write outreach messages, and shortlist resumes.
@@ -80,3 +81,7 @@ Included reference files cover:
 - Update reference files with your company-specific benchmarks
 - Add new job recipes under `jobs/` for additional role types
 - Adjust `references/` with your preferred search engines or platforms
+=======
+# Sourcing
+9 role-specific pipeline/outreach/shortlist/talent-map recipes - References: Salary benchmarks (LPA bands), Boolean search strings for LinkedIn/Naukri, Outreach templates (LinkedIn/email/WhatsApp), India hiring quirks (notice periods, CTC structurer, offer drops, relocation, bonds, English proficiency, moon-lighting, BGV realities)
+>>>>>>> 4a0a7cf2269bf5c21ca799e44e4bf943697f261e
