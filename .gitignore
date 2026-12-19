@@ -1,0 +1,20 @@
+# Logs
+logs/
+*.log
+
+# Runtime artifacts
+*.swp
+*.swo
+*.8m*
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*~.md
+
+# Skill auto-generated files
+india-*-sourcing-plan.md
+india-resumes-shortlist.md
+india-tech-talent-map.md
+india-sourcing-outreach.md
